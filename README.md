@@ -1,3 +1,7 @@
+> [!WARNING]
+> **ARCHIVED & UNMAINTAINED.** This repository is preserved solely to protect against lost media. It will not receive updates, fixes, or support. Issues and pull requests will not be answered.
+>
+> **Beware of scams:** the only official source is this repository. Do not run scripts, "updates", installers, or extensions posted by other users or third-party sites claiming to be Grand-V.
 # Grand-V
 
 **Launcher source:** [Rust source and build instructions](LauncherApp/rust/README.md). The launcher source is separate from the game assets.
