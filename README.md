@@ -6,6 +6,8 @@
 
 **Launcher source:** [Rust source and build instructions](LauncherApp/rust/README.md). The launcher source is separate from the game assets.
 
+**Phone-photo write failure:** [Verified native photo correction and installation instructions](PHOTO_FIX.md) for external build `8b0b5899ed`.
+
 The macOS apps are locally signed but are not Developer ID signed or notarized; full macOS/Linux gameplay validation remains pending.
 
 GTA V in the browser
